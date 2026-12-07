@@ -1,0 +1,5 @@
+images
+parsed_data
+__pycache__
+test.csv
+train.csv
