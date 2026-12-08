@@ -3,3 +3,4 @@ parsed_data
 __pycache__
 test.csv
 train.csv
+trained_model

@@ -25,7 +25,7 @@ ROOT = ""
 OUT_CSV = "submission.csv"
 MATCHUP_TERM = True   
 BS = 512      
-MODEL = "trained_model/stage2.pt"
+MODEL = "trained_model/final.pt"
 
 def resolve_path(link, root):
     """Same job as resolve_path in train.py: turn a CSV link into a real file path."""

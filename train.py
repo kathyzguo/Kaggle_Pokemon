@@ -37,8 +37,8 @@ TRAIN_PATH = "parsed_data/train.csv"
 VAL_PATH = "parsed_data/val.csv"
 OUTPUT_PATH_MODEL = "trained_model"
 EPOCHS1 = 25
-EPOCHS2 = 80
-EPOCHS3 = 20
+EPOCHS2 = 1
+EPOCHS3 = 0
 BATCH_SIZE = 256
 LR1 = 0.001
 LR_ENC = 0.0003
@@ -50,7 +50,7 @@ PATIENCE = 10
 PSEUDO_THRESHOLD = 0.97
 NO_MATCHUP = True
 DETACH_P = 0
-INIT = ""
+INIT = "trained_model/stage1.pt"
 MAX_ROWS = 0
 NO_AMP = True
 SEED = 0
@@ -268,7 +268,7 @@ def run_joint(model, tr, va, imgs, aug, dev, use_amp, name, epochs, lr_scale,
     print(f"\n=== {name} ===")
     N, bs = len(tr["y"]), BATCH_SIZE
     steps_per_epoch = max(1, N // bs)
-    opt = make_optimizer(model, LR_ENC * lr_scale, * lr_scale, WD)
+    opt = make_optimizer(model, LR_ENC * lr_scale, LR_HEAD * lr_scale, WD)
     sched = make_scheduler(opt, steps_per_epoch * epochs, steps_per_epoch)
     scaler = torch.cuda.amp.GradScaler(enabled=use_amp)
     ema = EMA(model, EMA_DECAY)
