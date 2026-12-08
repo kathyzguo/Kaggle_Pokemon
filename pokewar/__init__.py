@@ -1,0 +1,1 @@
+NUM_POKEMON = 1025

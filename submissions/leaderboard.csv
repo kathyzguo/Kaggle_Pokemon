@@ -1,0 +1,5 @@
+file,val_rmse,description
+v1_r18_mean.csv,1.7537,r18_e30 classifier + matchup base; unconstrained posterior mean
+v2_cons_r18wrn.csv,1.4167,r18_e30+wrn16-8_e30 ensemble; constrained decoding (id1<id2; unseen pairs)
+v3_cons_ens5_pseudo.csv,1.0850,5-classifier ensemble (r18na r34 r18w r18e80 wrn16-8); matchup dr.2 l4 ep600 ens3 + 77k pseudo-labeled unlabeled rows; constrained decoding
+v4a_cons_ps1x3.csv,0.8980,ensemble of 3 pseudo_v1-retrained classifiers (r34 r18w r18; 96.7-97.1% each; ens 97.4%); matchup + 77k pseudo rows; constrained decoding

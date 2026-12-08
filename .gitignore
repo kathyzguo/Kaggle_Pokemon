@@ -1,6 +1,34 @@
+# OS / editor
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Competition data (download from Kaggle)
 images
 parsed_data
-__pycache__
 test.csv
 train.csv
 trained_model
+data/
+
+# External PokeAPI dump (fetch command is in prep_pokedex.py)
+external/
+
+# Generated artifacts, model outputs, and logs
+artifacts/
+runs/
+runs_local/
+logs/
+*.npy
+*.npz
+*.log
+
+# Scratch images
+scratch/*.png
+
+# Submissions: keep only the leaderboard record
+submissions/*.csv
+!submissions/leaderboard.csv
